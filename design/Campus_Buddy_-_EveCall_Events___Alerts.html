@@ -1,0 +1,566 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "outline": "#757684",
+        "inverse-surface": "#233144",
+        "inverse-on-surface": "#eaf1ff",
+        "inverse-primary": "#b8c4ff",
+        "primary": "#00288e",
+        "tertiary-fixed-dim": "#ffb95f",
+        "on-error-container": "#93000a",
+        "surface-container-low": "#eff4ff",
+        "tertiary": "#4c2e00",
+        "surface-dim": "#ccdbf3",
+        "surface-container-high": "#dce9ff",
+        "surface-container": "#e6eeff",
+        "on-primary": "#ffffff",
+        "primary-container": "#1e40af",
+        "secondary-fixed-dim": "#6bd8cb",
+        "surface-tint": "#3755c3",
+        "secondary": "#006a61",
+        "surface-container-lowest": "#ffffff",
+        "outline-variant": "#c4c5d5",
+        "on-surface-variant": "#444653",
+        "on-secondary-container": "#006f66",
+        "tertiary-fixed": "#ffddb8",
+        "secondary-fixed": "#89f5e7",
+        "on-tertiary-fixed": "#2a1700",
+        "on-secondary-fixed-variant": "#005049",
+        "on-tertiary-fixed-variant": "#653e00",
+        "tertiary-container": "#6b4200",
+        "surface": "#f8f9ff",
+        "on-error": "#ffffff",
+        "on-tertiary": "#ffffff",
+        "error-container": "#ffdad6",
+        "primary-fixed": "#dde1ff",
+        "surface-variant": "#d5e3fc",
+        "surface-bright": "#f8f9ff",
+        "primary-fixed-dim": "#b8c4ff",
+        "on-secondary": "#ffffff",
+        "error": "#ba1a1a",
+        "on-surface": "#0d1c2e",
+        "on-primary-container": "#a8b8ff",
+        "surface-container-highest": "#d5e3fc",
+        "on-primary-fixed": "#001453",
+        "background": "#f8f9ff",
+        "on-primary-fixed-variant": "#173bab",
+        "on-background": "#0d1c2e",
+        "on-secondary-fixed": "#00201d",
+        "on-tertiary-container": "#ffa929",
+        "secondary-container": "#86f2e4"
+      },
+      "borderRadius": {
+        "DEFAULT": "0.25rem",
+        "lg": "0.5rem",
+        "xl": "0.75rem",
+        "full": "9999px"
+      },
+      "spacing": {
+        "margin": "2.5rem",
+        "gutter-mobile": "1rem",
+        "space-xs": "0.25rem",
+        "space-lg": "1.5rem",
+        "gutter": "1.5rem",
+        "space-sm": "0.5rem",
+        "space-md": "1rem",
+        "space-xl": "2.5rem",
+        "margin-mobile": "1.25rem"
+      },
+      "fontFamily": {
+        "headline-md": ["Plus Jakarta Sans"],
+        "headline-lg": ["Plus Jakarta Sans"],
+        "body-md": ["Plus Jakarta Sans"],
+        "body-sm": ["Plus Jakarta Sans"],
+        "display": ["Plus Jakarta Sans"],
+        "headline-sm": ["Plus Jakarta Sans"],
+        "headline-lg-mobile": ["Plus Jakarta Sans"],
+        "body-lg": ["Plus Jakarta Sans"],
+        "title-md": ["Plus Jakarta Sans"],
+        "label-lg": ["Plus Jakarta Sans"],
+        "label-sm": ["Plus Jakarta Sans"],
+        "label-md": ["Plus Jakarta Sans"]
+      },
+      "fontSize": {
+        "headline-md": ["1.5rem", {"lineHeight": "2rem", "letterSpacing": "-0.015em", "fontWeight": "600"}],
+        "headline-lg": ["2.25rem", {"lineHeight": "2.75rem", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+        "body-md": ["1rem", {"lineHeight": "1.5rem", "letterSpacing": "0em", "fontWeight": "400"}],
+        "body-sm": ["0.875rem", {"lineHeight": "1.35rem", "letterSpacing": "0.005em", "fontWeight": "400"}],
+        "display": ["3.5rem", {"lineHeight": "4.25rem", "letterSpacing": "-0.03em", "fontWeight": "800"}],
+        "headline-sm": ["1.25rem", {"lineHeight": "1.75rem", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+        "headline-lg-mobile": ["1.75rem", {"lineHeight": "2.25rem", "letterSpacing": "-0.015em", "fontWeight": "700"}],
+        "body-lg": ["1.125rem", {"lineHeight": "1.75rem", "letterSpacing": "0em", "fontWeight": "400"}],
+        "title-md": ["1.125rem", {"lineHeight": "1.6rem", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+        "label-lg": ["0.875rem", {"lineHeight": "1.25rem", "letterSpacing": "0.01em", "fontWeight": "600"}],
+        "label-sm": ["0.6875rem", {"lineHeight": "0.875rem", "letterSpacing": "0.04em", "fontWeight": "700"}],
+        "label-md": ["0.75rem", {"lineHeight": "1rem", "letterSpacing": "0.03em", "fontWeight": "600"}]
+      }
+    }
+  }
+}</script></head><body class="bg-background font-body-md text-on-surface antialiased min-h-screen relative overflow-x-hidden selection:bg-primary-fixed selection:text-on-primary-fixed"><div class="fixed inset-0 pointer-events-none z-0 overflow-hidden"><div class="absolute -top-20 -right-20 w-[950px] h-[950px] rounded-full bg-tertiary-fixed-dim/40 blur-[110px]" style="background: radial-gradient(circle, rgba(251, 191, 36, 0.42) 0%, rgba(245, 158, 11, 0.2) 50%, transparent 75%);"></div><div class="absolute -bottom-20 -left-20 w-[950px] h-[950px] rounded-full bg-primary-fixed/50 blur-[110px]" style="background: radial-gradient(circle, rgba(37, 99, 235, 0.32) 0%, rgba(30, 64, 175, 0.18) 55%, transparent 75%);"></div><div class="absolute bottom-0 left-0 right-0 h-[360px] blur-[100px] pointer-events-none" style="background: linear-gradient(to top, rgba(16, 185, 129, 0.3) 0%, rgba(16, 185, 129, 0.12) 50%, transparent 100%);"></div></div><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(30,64,175,0.05)]"><div class="h-20 w-full px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md shrink-0"><img alt="CB Logo" class="h-9 w-9 object-contain rounded-md shadow-sm" src="https://lh3.googleusercontent.com/aida/ALJJyrAMhEcf7xBn-MPPBE1qWs49yex8M-S6Wq71rDASPRv4JWwdtX0MccJe5rsJXSe1LlX3hnSCRNtp1lMuozWc2gGJyzaQbIWQysOd1xozcGHxljrPpxwCgs2Q3r0bdzPEWkm5jS9B8JnH5Zo1gZ54QAJMYB1eFbHQTqrwgEXgYkJcNeLV9Cw2BLZkYp0HnqLEvZWTlId6QjDLzAfqkAPOmTRcX0DQ0fgU0b17QjUGIWCI"><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary font-bold leading-none tracking-tight">Campus Buddy</span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium tracking-wide mt-0.5">Your Daily College Companion</span></div></div><div class="hidden xl:flex items-center flex-1 max-w-xs mx-space-md"><div class="relative w-full flex items-center"><span class="material-symbols-outlined absolute left-space-md text-outline pointer-events-none text-body-md">search</span><input class="w-full h-11 pl-11 pr-space-md rounded-full bg-surface-container-lowest/90 text-on-surface placeholder:text-outline font-body-sm text-body-sm shadow-[0_2px_8px_rgba(0,0,0,0.03)] focus:outline-none focus:bg-surface-container-lowest transition-all" placeholder="Search courses, notes, campus resources..." type="text"></div></div><nav class="hidden lg:flex items-center gap-space-xs p-1 rounded-full bg-surface-container-low/70 backdrop-blur-md" data-active-classes="bg-primary-container text-on-primary font-bold shadow-[0_4px_12px_rgba(30,64,175,0.20)]"><a class="px-space-md py-2 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="overview" href="#">Overview</a><a class="px-space-md py-2 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="classwork" href="#">ClassWork</a><a aria-current="page" class="px-space-md py-2 rounded-full transition-all bg-primary-container text-on-primary font-bold shadow-[0_4px_12px_rgba(30,64,175,0.20)]" data-path="evecall" href="#">EveCall</a><a class="px-space-md py-2 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="got-it" href="#">Got It</a></nav><div class="flex items-center gap-space-md shrink-0"><div class="flex items-center gap-space-sm px-space-md py-1.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-md shadow-[0_2px_8px_rgba(0,0,0,0.04)]"><div class="relative w-6 h-6 flex items-center justify-center"><svg class="w-full h-full -rotate-90 transform" viewBox="0 0 36 36"><path class="text-surface-container-high" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3.5"></path><path class="text-secondary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="88, 100" stroke-linecap="round" stroke-width="3.5"></path></svg><span class="absolute text-[8px] font-bold text-secondary">88%</span></div><div class="flex flex-col"><div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span><span class="font-label-md text-label-md text-on-surface font-semibold">Attendance: 88%</span></div><span class="font-label-sm text-label-sm text-secondary font-medium -mt-0.5">On Track</span></div></div><button aria-label="Notifications" class="relative p-2 rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-title-md">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-tertiary-fixed-dim ring-2 ring-surface-container-lowest"></span></button><div class="flex items-center pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_2px_6px_rgba(0,0,0,0.08)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMP9dhfQkF-65yysUz7VGFl7EkRTda3yXDodbLscSlXNQCrdM3KeC9azYDa2H0OgKcEbIGKETR-ajcB9YGfrfYYVNZylxi5X4CcRHB4IYonkz40N5--IRdAGJsW0xHymloR4uJvkiEM-qrsEMkYt9BkL3RWb5PgP2b39QSsMPtPGZNNazo1zIgMICazEaGab9DGGueOKsBrRC9HuhSJYu-2EkcwJlxyWte2_W_S4On"></div></div></div></header><main class="relative z-10 w-full pt-20 px-margin"><div class="flex flex-col w-full pb-space-xl">
+<!-- Top Banner / Editorial Overline & Header -->
+<section class="w-full pt-space-md mb-space-lg">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md">
+<div class="flex flex-col max-w-3xl">
+<div class="inline-flex items-center gap-space-xs mb-space-xs">
+<span class="px-space-sm py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm uppercase tracking-wider flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-error animate-ping"></span> Live Radar
+          </span>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Campus Bulletin • Term 2 Semester Sync</span>
+</div>
+<h1 class="font-display text-display text-on-surface tracking-tight font-extrabold flex items-center gap-space-sm">
+          EveCall
+          <span class="material-symbols-outlined text-secondary text-[2.75rem] select-none" style="font-variation-settings: 'FILL' 1;">campaign</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-1 leading-relaxed">
+          Official event radar, campus alerts, holidays, and extracurricular updates. Verified by Academic Affairs &amp; Student Council.
+        </p>
+</div>
+<!-- Quick Action Utilities: Notification Toggle & Calendar Sync -->
+<div class="flex flex-wrap items-center gap-space-sm shrink-0">
+<button class="flex items-center gap-space-xs px-space-md py-2.5 rounded-lg bg-surface-container-lowest/80 backdrop-blur-md shadow-sm hover:shadow-md text-on-surface transition-all duration-200" id="cal-sync-trigger">
+<span class="material-symbols-outlined text-title-md text-primary">event_available</span>
+<span class="font-label-lg text-label-lg font-semibold">Sync iCal / Outlook</span>
+<span class="material-symbols-outlined text-body-sm text-outline">arrow_drop_down</span>
+</button>
+<button class="flex items-center gap-space-xs px-space-md py-2.5 rounded-lg bg-primary-container text-on-primary shadow-sm hover:shadow-md transition-all duration-200 group" id="alert-settings-btn">
+<span class="material-symbols-outlined text-title-md group-hover:rotate-45 transition-transform">tune</span>
+<span class="font-label-lg text-label-lg font-semibold">Alert Prefs</span>
+<span class="w-2 h-2 rounded-full bg-secondary-fixed"></span>
+</button>
+</div>
+</div>
+</section>
+<!-- Filter Pill Bar & Search Bar Segment -->
+<section class="w-full mb-space-lg">
+<div class="p-space-xs rounded-xl bg-surface-container-low/70 backdrop-blur-md shadow-sm flex flex-col md:flex-row items-center justify-between gap-space-sm">
+<div class="flex items-center gap-1.5 overflow-x-auto w-full md:w-auto p-1 scrollbar-none" id="filter-tabs">
+<button class="filter-btn px-space-md py-2 rounded-lg font-label-lg text-label-lg font-bold bg-primary-container text-on-primary shadow-sm transition-all whitespace-nowrap" data-filter="all">
+          All Alerts <span class="ml-1 opacity-80 text-label-sm">(12)</span>
+</button>
+<button class="filter-btn px-space-md py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-filter="state">
+          State Level Events
+        </button>
+<button class="filter-btn px-space-md py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-filter="holiday">
+          Official Holidays
+        </button>
+<button class="filter-btn px-space-md py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-filter="classes">
+          Extra Classes &amp; Workshops
+        </button>
+<button class="filter-btn px-space-md py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-filter="club">
+          Club Events
+        </button>
+</div>
+<div class="flex items-center gap-space-xs w-full md:w-auto pr-2 pb-1 md:pb-0">
+<span class="material-symbols-outlined text-outline text-title-md ml-2">filter_alt</span>
+<select class="bg-transparent font-label-md text-label-md text-on-surface font-medium focus:outline-none cursor-pointer py-1 px-2 rounded hover:bg-surface-container" id="sort-order">
+<option value="urgent">Urgent &amp; Happening Next</option>
+<option value="newest">Recently Posted</option>
+<option value="calendar">By Calendar Date</option>
+</select>
+</div>
+</div>
+</section>
+<!-- Main Grid: 4 Frosted Mirror Cards + Interactive Bud AI Companion Rail -->
+<section class="w-full grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Left & Center Content: The 4 Classic Mirror Cards (8 Cols) -->
+<div class="lg:col-span-8 flex flex-col gap-space-lg" id="alerts-container">
+<!-- CARD 1: State-Level Collegiate Hackathon 2025 -->
+<article class="relative rounded-xl bg-surface-container-lowest/70 backdrop-blur-xl shadow-md p-space-lg overflow-hidden transition-all duration-300 hover:shadow-xl group" data-category="state" style="background: rgba(255, 255, 255, 0.72); backdrop-filter: blur(24px); border: 1px solid rgba(255, 255, 255, 0.85); box-shadow: rgba(31, 38, 135, 0.08) 0px 8px 32px 0px, rgba(255, 255, 255, 0.95) 0px 1px 1px 0px inset;">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs pb-space-sm">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="px-space-sm py-1 rounded-full bg-secondary-fixed/50 text-on-secondary-fixed font-label-sm text-label-sm uppercase font-bold tracking-wide flex items-center gap-1">
+<span class="material-symbols-outlined text-label-md text-secondary" style="font-variation-settings: 'FILL' 1;">trophy</span> State Level Competition
+            </span>
+<span class="font-label-md text-label-md text-on-surface-variant">Reg Closes in 48h</span>
+</div>
+<span class="inline-flex items-center gap-1 font-label-md text-label-md text-secondary font-bold">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Tier-1 Credit Approved
+          </span>
+</div>
+<div class="mt-space-xs flex flex-col md:flex-row gap-space-md items-start">
+<div class="w-full md:w-44 h-36 rounded-lg overflow-hidden shrink-0 shadow-sm relative group-hover:scale-[1.02] transition-transform duration-300">
+<img class="w-full h-full object-cover" data-alt="Energetic collegiate computer science hackathon arena with students collaborating over laptops and digital displays under soft modern blue ambient studio lighting, high tech aesthetic, editorial campus photo style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJ2aJbJeA3ktT9hQCXbuEtEpbpQl6ZX-rrFP-cQPI8picCPQ4WakUZ14w56AmqXpRIMCm8IdisRp5J5hS-58ynccnmn5o-VSU7ioUlpxcpzdnWSZR7r9OecSeHBJBO1Qm0-hevjjKNeyhJtDKuXmVESRax5tApzapghJ5of2cur0F7Ttav69ZhyD9XtLZ4-MfkqjnTj-C7QiBWyxB9oUinxyyBTunTC3lDfQ0qsIqO">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
+<div class="absolute bottom-2 left-2 text-on-primary font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">location_on</span> Grand Arena Hall B
+            </div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-space-sm">
+<h2 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors font-bold tracking-tight">
+                State-Level Collegiate Hackathon 2025
+              </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 line-clamp-2">
+              48-hour prototype challenge on AI for Sustainable Smart Cities. Open to multi-disciplinary undergraduate squads with mentors from national research labs.
+            </p>
+<div class="mt-space-sm grid grid-cols-2 sm:grid-cols-3 gap-space-xs">
+<div class="p-2 rounded bg-surface-container-low/60 flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Date &amp; Duration</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Nov 22 - 24 (48h)</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low/60 flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Grand Prize Pool</span>
+<span class="font-label-md text-label-md text-secondary font-bold">$15,000 Cash + Grants</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low/60 flex flex-col col-span-2 sm:col-span-1">
+<span class="font-label-sm text-label-sm text-outline">Team Status</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">3-4 Members/Squad</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<div class="flex -space-x-2 overflow-hidden">
+<div class="inline-block h-7 w-7 rounded-full ring-2 ring-surface-container-lowest bg-surface-container-high flex items-center justify-center font-label-sm text-label-sm font-bold text-primary">JD</div>
+<div class="inline-block h-7 w-7 rounded-full ring-2 ring-surface-container-lowest bg-surface-variant flex items-center justify-center font-label-sm text-label-sm font-bold text-secondary">MK</div>
+<div class="inline-block h-7 w-7 rounded-full ring-2 ring-surface-container-lowest bg-tertiary-fixed flex items-center justify-center font-label-sm text-label-sm font-bold text-tertiary">+19</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Seeking frontend dev &amp; UX lead</span>
+</div>
+<div class="flex items-center gap-space-xs ml-auto">
+<button class="px-space-md py-2 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-primary font-label-lg text-label-lg font-semibold transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-title-md">group_add</span> Team Formation Board
+            </button>
+<a class="px-space-md py-2 rounded-lg bg-primary text-on-primary hover:bg-primary-container font-label-lg text-label-lg font-semibold transition-all shadow-sm flex items-center gap-1" href="#">
+<span>Register Team</span>
+<span class="material-symbols-outlined text-title-md">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- CARD 2: Official Academic Holiday Notice -->
+<article class="relative rounded-xl bg-surface-container-lowest/70 backdrop-blur-xl shadow-md p-space-lg overflow-hidden transition-all duration-300 hover:shadow-xl group" data-category="holiday" style="background: rgba(255, 255, 255, 0.72); backdrop-filter: blur(24px); border: 1px solid rgba(255, 255, 255, 0.85); box-shadow: rgba(31, 38, 135, 0.08) 0px 8px 32px 0px, rgba(255, 255, 255, 0.95) 0px 1px 1px 0px inset;">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs pb-space-sm">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm uppercase font-bold tracking-wide flex items-center gap-1">
+<span class="material-symbols-outlined text-label-md text-tertiary-container" style="font-variation-settings: 'FILL' 1;">notifications_active</span> Dean's Gazette Notice
+            </span>
+<span class="font-label-md text-label-md text-on-surface-variant">Official Order #AC-884</span>
+</div>
+<span class="font-label-md text-label-md text-outline">Published 4 hours ago</span>
+</div>
+<div class="mt-space-xs">
+<h2 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors font-bold tracking-tight">
+            Official Academic Holiday Notice: Spring Recess &amp; Library Operational Hours
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 leading-relaxed">
+            All institutional lectures, lab practicals, and collegiate offices will observe standard recess from Monday, March 24 through Friday, March 28. Central University Library and 24/7 Digital Commons maintain modified access schedules.
+          </p>
+<div class="mt-space-md p-space-md rounded-lg bg-surface-container-low/70 flex flex-col md:flex-row gap-space-md md:items-center justify-between">
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed-dim/40 flex items-center justify-center shrink-0 text-tertiary">
+<span class="material-symbols-outlined text-headline-sm">local_library</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface font-bold">Library Hours Revision</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">North Wing: 08:00 - 20:00 • South Digital Hub: Continuous Card Access Active</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container-lowest text-primary font-label-md text-label-md font-semibold hover:bg-surface-container transition-colors flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-body-md">download</span> PDF Circular
+              </button>
+<button class="p-2 rounded-lg text-outline hover:text-on-surface hover:bg-surface-container transition-colors" title="Bookmark notification">
+<span class="material-symbols-outlined text-title-md">bookmark</span>
+</button>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-secondary">verified</span> Office of Academic Registrar • Confirmed
+          </span>
+<a class="font-label-md text-label-md text-primary font-semibold hover:underline flex items-center gap-0.5" href="#">
+            View full calendar memo <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+</article>
+<!-- CARD 3: Extra Revision Sessions (Discrete Mathematics) -->
+<article class="relative rounded-xl bg-surface-container-lowest/70 backdrop-blur-xl shadow-md p-space-lg overflow-hidden transition-all duration-300 hover:shadow-xl group" data-category="classes" style="background: rgba(255, 255, 255, 0.72); backdrop-filter: blur(24px); border: 1px solid rgba(255, 255, 255, 0.85); box-shadow: rgba(31, 38, 135, 0.08) 0px 8px 32px 0px, rgba(255, 255, 255, 0.95) 0px 1px 1px 0px inset;">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs pb-space-sm">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="px-space-sm py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm uppercase font-bold tracking-wide flex items-center gap-1">
+<span class="material-symbols-outlined text-label-md text-primary" style="font-variation-settings: 'FILL' 1;">school</span> Remedial &amp; Exam Prep
+            </span>
+<span class="font-label-md text-label-md text-on-surface-variant">Faculty of Computing</span>
+</div>
+<span class="px-space-sm py-0.5 rounded-full bg-secondary-fixed/50 text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+            Attendance Credit: Optional (+2% Bonus)
+          </span>
+</div>
+<div class="mt-space-xs flex flex-col md:flex-row gap-space-md items-start">
+<div class="w-full md:w-44 h-36 rounded-lg overflow-hidden shrink-0 shadow-sm relative group-hover:scale-[1.02] transition-transform duration-300">
+<img class="w-full h-full object-cover" data-alt="University lecture amphitheater with mathematics professor writing complex graph theory algorithms on high resolution smart glass boards, warm focused academic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBa46Y5i7D4kdkVsVMEVXPd5nkEh_vnuqdWWeodEtziYcVDmHNkUiHNKkpNp8LxSMUKVq-om3dTspwFItkTa33jnSD5d6Kkj1rkViUyJ6F5x772PqGffosrp3qWjWT--0Y97WGd6gdn5KoFBSNZzRljspHSKAn8giOHa7NRNBxtE-O5TZ7Ql_QCyG1MrK9GaAPnwTiKjaIPpQbjXBbIVcGWyAVrOgI0ZsKUoJRqH-rq">
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container/70 to-transparent"></div>
+<div class="absolute bottom-2 left-2 text-on-primary font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">meeting_room</span> Turing Lecture Hall 3
+            </div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-space-sm">
+<h2 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors font-bold tracking-tight">
+                Discrete Mathematics Revision Session: Graph Theory &amp; Recurrences
+              </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              Conducted by <strong class="text-on-surface">Prof. Henderson</strong>. Intensive review tackling recurring mid-term exam pitfalls, tree traversals, and combinatorial proofs.
+            </p>
+<div class="mt-space-sm flex flex-wrap items-center gap-space-md">
+<div class="flex items-center gap-1.5 text-on-surface">
+<span class="material-symbols-outlined text-primary text-body-lg">calendar_month</span>
+<span class="font-label-md text-label-md font-semibold">Saturday, Oct 18</span>
+</div>
+<div class="flex items-center gap-1.5 text-on-surface">
+<span class="material-symbols-outlined text-primary text-body-lg">schedule</span>
+<span class="font-label-md text-label-md font-semibold">10:00 AM – 12:30 PM EST</span>
+</div>
+<div class="flex items-center gap-1.5 text-secondary font-semibold">
+<span class="material-symbols-outlined text-body-lg">sensors</span>
+<span class="font-label-md text-label-md">Hybrid Stream Enabled</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-title-md">attachment</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Cheat sheet &amp; question banks pre-uploaded (CS-204)</span>
+</div>
+<div class="flex items-center gap-space-xs ml-auto">
+<button class="px-space-md py-2 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-lg text-label-lg font-semibold transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-title-md">menu_book</span> Problem Set
+            </button>
+<button class="px-space-md py-2 rounded-lg bg-primary-container text-on-primary hover:bg-primary font-label-lg text-label-lg font-semibold transition-all shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-title-md">check_circle</span> Reserve Seat (14 Left)
+            </button>
+</div>
+</div>
+</article>
+<!-- CARD 4: Robotics Club Annual Showcase & Drone Race -->
+<article class="relative rounded-xl bg-surface-container-lowest/70 backdrop-blur-xl shadow-md p-space-lg overflow-hidden transition-all duration-300 hover:shadow-xl group" data-category="club" style="background: rgba(255, 255, 255, 0.72); backdrop-filter: blur(24px); border: 1px solid rgba(255, 255, 255, 0.85); box-shadow: rgba(31, 38, 135, 0.08) 0px 8px 32px 0px, rgba(255, 255, 255, 0.95) 0px 1px 1px 0px inset;">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs pb-space-sm">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="px-space-sm py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm uppercase font-bold tracking-wide flex items-center gap-1">
+<span class="material-symbols-outlined text-label-md" style="font-variation-settings: 'FILL' 1;">smart_toy</span> Club Showcase &amp; Expo
+            </span>
+<span class="font-label-md text-label-md text-on-surface-variant">Annual Flagship Festival</span>
+</div>
+<span class="font-label-md text-label-md text-secondary font-bold">Open to All Majors</span>
+</div>
+<div class="mt-space-xs flex flex-col md:flex-row gap-space-md items-start">
+<div class="w-full md:w-44 h-36 rounded-lg overflow-hidden shrink-0 shadow-sm relative group-hover:scale-[1.02] transition-transform duration-300">
+<img class="w-full h-full object-cover" data-alt="College robotics team testing autonomous FPV quadcopters through an illuminated obstacle course inside the indoor athletics stadium, high energy neon highlights, sharp editorial photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWdpsffTTD6K8asQ8idaDEi-l5nMA8CprSulVV2ua0D6F0PanH0YhTIGHWF-hhg4Y3sl62Je52b8YzfNVfCeXG5-6HAgPlcUjm7xhSB7rCFQAMhRDOk8MUURG4X6WMpNHbr0vW3cnOWHi8a1NGxAsTQZeRSrP9TvYaSpJ5EnXQ5bq7jOE6_bpPEpqlBEIOE5DtaPO4a943rRSf_Gi97zbjpbUlutRMjEihoRHXVuK5">
+<div class="absolute inset-0 bg-gradient-to-t from-secondary/60 to-transparent"></div>
+<div class="absolute bottom-2 left-2 text-on-primary font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">flight</span> Campus Quad &amp; Quad-Dome
+            </div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-space-sm">
+<h2 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors font-bold tracking-tight">
+                Robotics Club Annual Showcase &amp; Micro-Drone Grand Prix
+              </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              Experience student-built combat bots, autonomous delivery rover tests, and an indoor FPV speed track. Calling all enthusiastic student marshals, tech crew, and spectators.
+            </p>
+<div class="mt-space-sm grid grid-cols-2 sm:grid-cols-3 gap-space-xs">
+<div class="p-2 rounded bg-surface-container-low/60 flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Date &amp; Time</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Friday, Nov 07 • 3 PM</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low/60 flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Volunteer Perks</span>
+<span class="font-label-md text-label-md text-secondary font-bold">Free Kit + Food Vouchers</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low/60 flex flex-col col-span-2 sm:col-span-1">
+<span class="font-label-sm text-label-sm text-outline">Entry Pass</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Free (Student ID)</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-title-md">volunteer_activism</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">32 volunteer slots remaining</span>
+</div>
+<div class="flex items-center gap-space-xs ml-auto">
+<button class="px-space-md py-2 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-secondary font-label-lg text-label-lg font-semibold transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-title-md">handshake</span> Join as Volunteer
+            </button>
+<button class="px-space-md py-2 rounded-lg bg-secondary text-on-secondary hover:bg-on-secondary-container font-label-lg text-label-lg font-semibold transition-all shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-title-md">confirmation_number</span> RSVP Attendee
+            </button>
+</div>
+</div>
+</article>
+</div>
+<!-- Right Sidebar: Interactive Modules & Bud AI Helper (4 Cols) -->
+<div class="lg:col-span-4 flex flex-col gap-space-lg">
+<!-- Bud AI Helper Card (Featured Conversational Prompt) -->
+<div class="relative rounded-xl bg-surface-container-lowest/80 backdrop-blur-xl shadow-md p-space-lg overflow-hidden group" style="background: rgba(255, 255, 255, 0.75); backdrop-filter: blur(24px); border: 1px solid rgba(255, 255, 255, 0.88); box-shadow: rgba(31, 38, 135, 0.08) 0px 8px 32px 0px, rgba(255, 255, 255, 0.95) 0px 1px 1px 0px inset;">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded-full bg-gradient-to-tr from-primary to-secondary flex items-center justify-center text-on-primary shadow-sm">
+<span class="material-symbols-outlined text-title-md">smart_toy</span>
+</div>
+<span class="font-title-md text-title-md font-bold text-on-surface">Bud AI Event Intel</span>
+</div>
+<span class="px-space-xs py-0.5 rounded-full bg-secondary-fixed/40 text-on-secondary-fixed font-label-sm text-label-sm font-semibold">Ready</span>
+</div>
+<!-- Conversational Bubble -->
+<div class="p-space-md rounded-lg bg-surface-container-low/80 mb-space-sm">
+<p class="font-body-sm text-body-sm text-on-surface leading-relaxed">
+            "Hey Alex! You have <strong>Discrete Math Revision</strong> this Saturday at 10 AM. That won't clash with your 88% attendance streak. Want me to add it to your calendar?"
+          </p>
+</div>
+<!-- Suggestion Chips / Action Prompts -->
+<div class="flex flex-col gap-space-xs">
+<button class="w-full text-left p-2.5 rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors font-label-md text-label-md text-on-surface flex items-center justify-between group/chip">
+<span class="flex items-center gap-1.5 truncate">
+<span class="material-symbols-outlined text-primary text-body-md">help</span>
+              "Are there any extra classes this week?"
+            </span>
+<span class="material-symbols-outlined text-outline group-hover/chip:text-primary transition-colors text-sm">send</span>
+</button>
+<button class="w-full text-left p-2.5 rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors font-label-md text-label-md text-on-surface flex items-center justify-between group/chip">
+<span class="flex items-center gap-1.5 truncate">
+<span class="material-symbols-outlined text-primary text-body-md">assignment_late</span>
+              "Which events offer tier-1 academic credit?"
+            </span>
+<span class="material-symbols-outlined text-outline group-hover/chip:text-primary transition-colors text-sm">send</span>
+</button>
+</div>
+<div class="mt-space-sm pt-space-xs flex items-center">
+<div class="relative w-full flex items-center">
+<input class="w-full h-10 pl-3 pr-10 rounded-lg bg-surface text-on-surface placeholder:text-outline font-body-sm text-body-sm shadow-inner focus:outline-none focus:ring-2 focus:ring-primary/20" placeholder="Ask Bud about events, clashes, deadlines..." type="text">
+<button aria-label="Send Query" class="absolute right-1.5 p-1 rounded-md bg-primary text-on-primary flex items-center justify-center hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-body-md">arrow_upward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Quick Calendar Sync & Schedule Outlook Module -->
+<div class="rounded-xl bg-surface-container-lowest/70 backdrop-blur-xl shadow-md p-space-lg flex flex-col" style="background: rgba(255, 255, 255, 0.72); backdrop-filter: blur(24px); border: 1px solid rgba(255, 255, 255, 0.85); box-shadow: rgba(31, 38, 135, 0.08) 0px 8px 32px 0px, rgba(255, 255, 255, 0.95) 0px 1px 1px 0px inset;">
+<div class="flex items-center justify-between mb-space-sm">
+<h3 class="font-title-md text-title-md font-bold text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-title-md">today</span> Upcoming on Your Radar
+          </h3>
+<span class="font-label-sm text-label-sm text-outline">Oct - Nov 2025</span>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Item 1 -->
+<div class="flex items-start gap-space-sm p-2 rounded-lg hover:bg-surface-container-low transition-colors">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed/50 flex flex-col items-center justify-center shrink-0">
+<span class="font-label-sm text-label-sm uppercase font-bold text-primary leading-none">Sat</span>
+<span class="font-headline-sm text-headline-sm font-extrabold text-on-primary-fixed leading-none mt-0.5">18</span>
+</div>
+<div class="flex-1 min-w-0">
+<h4 class="font-label-lg text-label-lg font-bold text-on-surface truncate">Math Revision Session</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant">10:00 AM • Prof. Henderson</p>
+</div>
+<span class="w-2 h-2 rounded-full bg-secondary shrink-0 mt-1.5" title="Confirmed on Calendar"></span>
+</div>
+<!-- Item 2 -->
+<div class="flex items-start gap-space-sm p-2 rounded-lg hover:bg-surface-container-low transition-colors">
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed flex flex-col items-center justify-center shrink-0">
+<span class="font-label-sm text-label-sm uppercase font-bold text-tertiary leading-none">Mon</span>
+<span class="font-headline-sm text-headline-sm font-extrabold text-on-tertiary-fixed leading-none mt-0.5">24</span>
+</div>
+<div class="flex-1 min-w-0">
+<h4 class="font-label-lg text-label-lg font-bold text-on-surface truncate">Spring Recess Begins</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant">All Day • Campus Closed</p>
+</div>
+<span class="w-2 h-2 rounded-full bg-tertiary-container shrink-0 mt-1.5" title="Holiday"></span>
+</div>
+<!-- Item 3 -->
+<div class="flex items-start gap-space-sm p-2 rounded-lg hover:bg-surface-container-low transition-colors">
+<div class="w-10 h-10 rounded-lg bg-secondary-fixed/50 flex flex-col items-center justify-center shrink-0">
+<span class="font-label-sm text-label-sm uppercase font-bold text-secondary leading-none">Fri</span>
+<span class="font-headline-sm text-headline-sm font-extrabold text-on-secondary-fixed leading-none mt-0.5">07</span>
+</div>
+<div class="flex-1 min-w-0">
+<h4 class="font-label-lg text-label-lg font-bold text-on-surface truncate">Robotics Drone Expo</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant">03:00 PM • Quad Dome</p>
+</div>
+<span class="w-2 h-2 rounded-full bg-outline-variant shrink-0 mt-1.5" title="Unsynced"></span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex flex-col gap-space-xs">
+<button class="w-full py-2.5 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-primary font-label-lg text-label-lg font-bold transition-all flex items-center justify-center gap-1.5">
+<span class="material-symbols-outlined text-title-md">sync</span> Sync EveCall to Google Calendar
+          </button>
+<span class="text-center font-label-sm text-label-sm text-outline">Auto-refreshes every 6 hours via Student API</span>
+</div>
+</div>
+<!-- Campus Emergency & Hotlines Quick-Bar -->
+<div class="rounded-xl bg-surface-container-low/60 backdrop-blur-md p-space-md flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-bold">Instant Campus Lines</span>
+<div class="flex items-center justify-between text-on-surface font-label-md text-label-md">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-error text-body-md">health_and_safety</span> Health Center:</span>
+<span class="font-semibold text-primary">ext. 4402</span>
+</div>
+<div class="flex items-center justify-between text-on-surface font-label-md text-label-md">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-body-md">shield</span> Campus Security:</span>
+<span class="font-semibold text-primary">ext. 9110</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Embedded Interactive Logic -->
+<script>
+  (function () {
+    // Interactive Tab Filtering
+    const tabs = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('#alerts-container > article');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        // Toggle Active Tab Visuals
+        tabs.forEach(t => {
+          t.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-sm');
+          t.classList.add('text-on-surface-variant', 'hover:bg-surface-container');
+        });
+        tab.classList.remove('text-on-surface-variant', 'hover:bg-surface-container');
+        tab.classList.add('bg-primary-container', 'text-on-primary', 'shadow-sm');
+
+        const filter = tab.getAttribute('data-filter');
+
+        cards.forEach(card => {
+          const category = card.getAttribute('data-category');
+          if (filter === 'all' || category === filter) {
+            card.classList.remove('hidden');
+            card.classList.add('flex');
+          } else {
+            card.classList.remove('flex');
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Calendar Sync notification simulation
+    const syncBtn = document.getElementById('cal-sync-trigger');
+    if (syncBtn) {
+      syncBtn.addEventListener('click', () => {
+        const originalText = syncBtn.innerHTML;
+        syncBtn.innerHTML = `<span class="material-symbols-outlined text-title-md text-secondary animate-spin">refresh</span> <span class="font-label-lg text-label-lg font-bold text-secondary">Syncing...</span>`;
+        setTimeout(() => {
+          syncBtn.innerHTML = `<span class="material-symbols-outlined text-title-md text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span> <span class="font-label-lg text-label-lg font-bold text-secondary">Calendars Synced!</span>`;
+          setTimeout(() => {
+            syncBtn.innerHTML = originalText;
+          }, 2400);
+        }, 900);
+      });
+    }
+  })();
+</script></main><footer class="relative z-10 w-full mt-space-xl bg-surface-container-lowest/70 backdrop-blur-md py-space-lg"><div class="w-full px-margin flex flex-col sm:flex-row items-center justify-between gap-space-md text-center sm:text-left"><div class="flex items-center gap-space-sm"><span class="font-title-md text-title-md text-primary font-bold">Campus Buddy</span><span class="font-body-sm text-body-sm text-on-surface-variant">• Collegiate Life Simplified</span></div><div class="flex items-center gap-space-lg"><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" href="#">Academic Calendar</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" href="#">Student Portal</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" href="#">Campus Helpdesk</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" href="#">Privacy</a></div><span class="font-label-md text-label-md text-on-surface-variant">© 2025 Campus Buddy. All rights reserved.</span></div></footer><div class="fixed bottom-space-lg right-space-lg z-50 flex items-center gap-space-sm select-none"><div class="px-space-md py-2 rounded-full bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_8px_24px_rgba(0,0,0,0.08)] flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-secondary-fixed-dim animate-ping"></span><span class="font-label-md text-label-md text-on-surface font-medium">Hi, ask Bud anything!</span></div><button aria-label="Bud AI Assistant" class="w-14 h-14 rounded-full bg-gradient-to-tr from-primary-container via-surface-tint to-secondary flex items-center justify-center text-on-primary shadow-[0_8px_24px_rgba(30,64,175,0.30)] hover:scale-105 active:scale-95 transition-all duration-200 group relative"><span class="material-symbols-outlined text-headline-sm transition-transform duration-300 group-hover:rotate-12">smart_toy</span><span class="absolute -top-1 -right-1 flex h-3.5 w-3.5"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary-fixed-dim opacity-75"></span><span class="relative inline-flex rounded-full h-3.5 w-3.5 bg-tertiary-fixed-dim"></span></span></button></div>
+
+</body></html>
